@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F6F5F2"/>
+      <stop offset="100%" stop-color="#EAE8E2"/>
+    </linearGradient>
+    <linearGradient id="plinth" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E2DFD7"/>
+      <stop offset="100%" stop-color="#D5D1C8"/>
+    </linearGradient>
+    <linearGradient id="navyGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#163056"/>
+      <stop offset="100%" stop-color="#0B1D39"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#C2410C"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#0B1D39" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="472" rx="230" ry="26" fill="#0B1D39" opacity="0.08"/>
+  <rect x="130" y="458" width="540" height="18" rx="4" fill="url(#plinth)"/>
+  <g filter="url(#softShadow)">
+    
+      <rect x="275" y="165" width="250" height="293" rx="34" fill="url(#navyGrad)"/>
+      <path d="M275 235 C275 180, 525 180, 525 235 L525 270 L275 270 Z" fill="#1E3A5F"/>
+      <rect x="330" y="210" width="24" height="110" rx="6" fill="#9A6B42"/>
+      <rect x="446" y="210" width="24" height="110" rx="6" fill="#9A6B42"/>
+      <rect x="330" y="295" width="24" height="16" rx="3" fill="#EA580C"/>
+      <rect x="446" y="295" width="24" height="16" rx="3" fill="#EA580C"/>
+      <rect x="310" y="335" width="180" height="95" rx="12" fill="#0F172A" opacity="0.45"/>
+      <path d="M365 165 C365 135, 435 135, 435 165" fill="none" stroke="#9A6B42" stroke-width="14" stroke-linecap="round"/>
+    
+  </g>
+  <text x="400" y="546" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" letter-spacing="2.5" fill="#64748B">18OZ WAXED CANVAS · COMMUTER PACK</text>
+</svg>

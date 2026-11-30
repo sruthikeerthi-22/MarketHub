@@ -1,0 +1,6 @@
+{
+  "name": "MarketHub",
+  "description": "Multi-vendor e-commerce marketplace featuring independent seller storefronts, multi-seller cart splitting, simulated payment checkout, order tracking, and dedicated dashboards for customers, sellers, and platform administrators.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
